@@ -1,0 +1,9 @@
+SpeechRecognition
+gTTS
+deep-translator
+openai-whisper
+torch
+sounddevice
+pyaudio
+playsound==1.2.2
+scipy
